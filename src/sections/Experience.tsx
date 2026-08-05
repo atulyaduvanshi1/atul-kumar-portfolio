@@ -1,4 +1,4 @@
-import { Building2, MapPin } from 'lucide-react'
+import { MapPin } from 'lucide-react'
 import { experience } from '@/data'
 import { Container } from '@/components/common/Container'
 import { SectionHeading } from '@/components/common/SectionHeading'
@@ -41,25 +41,28 @@ export function Experience() {
 
                   <div className="glass rounded-2xl p-6 sm:p-8">
                     <div className="flex flex-wrap items-start justify-between gap-4">
-                      <div>
-                        <h3 className="text-xl font-semibold text-foreground">
-                          {entry.role}
-                        </h3>
-                        <div className="mt-1.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted-foreground">
-                          <span className="inline-flex items-center gap-1.5">
-                            <Building2
-                              className="h-3.5 w-3.5"
-                              aria-hidden="true"
-                            />
-                            {entry.company}
-                          </span>
-                          <span className="inline-flex items-center gap-1.5">
-                            <MapPin
-                              className="h-3.5 w-3.5"
-                              aria-hidden="true"
-                            />
-                            {entry.location}
-                          </span>
+                      <div className="flex items-start gap-4">
+                        <img
+                          src={entry.logo}
+                          alt={`${entry.company} logo`}
+                          width={44}
+                          height={44}
+                          className="h-11 w-11 shrink-0 rounded-xl border border-border object-cover"
+                        />
+                        <div>
+                          <h3 className="text-xl font-semibold text-foreground">
+                            {entry.role}
+                          </h3>
+                          <div className="mt-1.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted-foreground">
+                            <span>{entry.company}</span>
+                            <span className="inline-flex items-center gap-1.5">
+                              <MapPin
+                                className="h-3.5 w-3.5"
+                                aria-hidden="true"
+                              />
+                              {entry.location}
+                            </span>
+                          </div>
                         </div>
                       </div>
                       <Badge variant={entry.current ? 'accent' : 'default'}>

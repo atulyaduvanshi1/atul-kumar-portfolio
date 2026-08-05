@@ -1,7 +1,10 @@
+import photo from '@/assets/images/atul-kumar.jpg'
+
 export const profile = {
   name: 'Atul Kumar',
   title: 'Senior React Frontend Engineer',
   tagline: 'Building fast, accessible, enterprise-grade web apps.',
+  photo,
   summary:
     'Frontend engineer with 7+ years building scalable, enterprise-grade web applications for government, retail, fintech, and healthcare clients. Deep expertise in React, Next.js, and TypeScript, with hands-on ownership of design systems, complex state architecture, and performance optimization. Currently delivering government-backed smart city dashboards and global retail commerce platforms at Nagarro.',
   location: 'Lucknow, Uttar Pradesh, India',

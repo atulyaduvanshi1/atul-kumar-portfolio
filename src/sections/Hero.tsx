@@ -22,9 +22,28 @@ export function Hero() {
 
       <Container className="flex flex-col items-center text-center">
         <motion.div
+          initial={{ opacity: 0, scale: 0.9 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+          className="relative mb-6 h-24 w-24 sm:h-28 sm:w-28"
+        >
+          <div
+            aria-hidden="true"
+            className="animate-glow absolute -inset-2 rounded-full bg-accent/30 blur-xl"
+          />
+          <img
+            src={profile.photo}
+            alt={profile.name}
+            width={112}
+            height={112}
+            className="relative h-full w-full rounded-full border-2 border-border object-cover"
+          />
+        </motion.div>
+
+        <motion.div
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+          transition={{ duration: 0.6, delay: 0.05, ease: [0.16, 1, 0.3, 1] }}
           className="mb-8 inline-flex items-center gap-2 rounded-full border border-border bg-surface/60 px-4 py-1.5 text-xs font-medium text-muted-foreground backdrop-blur-sm"
         >
           <Sparkles className="h-3.5 w-3.5 text-accent" aria-hidden="true" />

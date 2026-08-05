@@ -1,3 +1,6 @@
+import nagarroLogo from '@/assets/images/nagarro-logo.png'
+import globalLogicLogo from '@/assets/images/globallogic-logo.png'
+
 export interface Engagement {
   client: string
   period: string
@@ -8,6 +11,7 @@ export interface ExperienceEntry {
   id: string
   role: string
   company: string
+  logo: string
   location: string
   period: string
   summary: string
@@ -21,6 +25,7 @@ export const experience: ExperienceEntry[] = [
     id: 'nagarro',
     role: 'Associate Staff Engineer',
     company: 'Nagarro Software Pvt. Ltd.',
+    logo: nagarroLogo,
     location: 'Gurgaon, India',
     period: 'Jan 2022 — Present',
     current: true,
@@ -75,6 +80,7 @@ export const experience: ExperienceEntry[] = [
     id: 'globallogic',
     role: 'Software Engineer',
     company: 'GlobalLogic Pvt. Ltd. (Hitachi Group)',
+    logo: globalLogicLogo,
     location: 'Noida, India',
     period: 'Mar 2019 — Dec 2021',
     summary:
