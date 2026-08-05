@@ -1,0 +1,110 @@
+export interface Engagement {
+  client: string
+  period: string
+  bullets: string[]
+}
+
+export interface ExperienceEntry {
+  id: string
+  role: string
+  company: string
+  location: string
+  period: string
+  summary: string
+  highlights: string[]
+  engagements: Engagement[]
+  current?: boolean
+}
+
+export const experience: ExperienceEntry[] = [
+  {
+    id: 'nagarro',
+    role: 'Associate Staff Engineer',
+    company: 'Nagarro Software Pvt. Ltd.',
+    location: 'Gurgaon, India',
+    period: 'Jan 2022 — Present',
+    current: true,
+    summary:
+      'Delivering enterprise-grade digital platforms for government-backed and global retail clients — spanning full-stack frontend architecture, authentication systems, real-time data visualization, and design-system development.',
+    highlights: [
+      'Collaborated with product managers, designers, QA engineers, and backend developers to build scalable, maintainable React applications while enforcing coding standards and best practices.',
+      'Mentored junior engineers on React, component architecture, and frontend best practices, improving onboarding, code quality, and overall team productivity.',
+      'Championed Storybook-driven component development across enterprise client engagements, partnering with UI/UX designers and product managers to translate Figma designs into pixel-accurate, accessible interfaces.',
+      'Received a "Highly Valuable" rating in the 2025–26 appraisal cycle for exceptional performance, ownership of mission-critical projects, and consistent delivery of scalable, high-quality frontend solutions.',
+    ],
+    engagements: [
+      {
+        client:
+          'Smart City Hub — Saudi Arabia government-affiliated digital platform',
+        period: 'May 2025 — Present',
+        bullets: [
+          'Developed scalable dashboard applications using Next.js, React, and TypeScript with App Router, reusable layouts, and modular component architecture.',
+          'Built and maintained a scalable design system using Tailwind CSS and shadcn/ui, ensuring consistent styling across the platform.',
+          'Implemented multi-role authentication (Admin, Company, Partner) with RBAC for secure, dynamic access control.',
+          'Integrated RESTful APIs with authentication, caching, pagination, and error handling to deliver responsive, data-driven dashboard experiences.',
+          'Built modular custom React hooks and leveraged Redux Toolkit for centralized state management, simplifying complex state logic across authentication and dashboard modules.',
+          'Engineered interactive Mapbox GL JS visualizations with animations, custom markers, and real-time geospatial analytics for operational dashboards.',
+          'Leveraged TanStack Query for efficient server-state management, caching, and background data synchronization, reducing redundant API calls and improving data consistency.',
+          'Optimized application performance through code splitting, lazy loading, memoization, and efficient rendering — achieving ~30% faster page loads, improved Core Web Vitals (LCP, INP, CLS), and seamless cross-browser compatibility.',
+        ],
+      },
+      {
+        client: 'Marionnaud — A.S. Watson Group',
+        period: 'Jan 2023 — Apr 2025',
+        bullets: [
+          'Developed reusable and lightweight web components using LitElement for high-performance UI.',
+          'Integrated LitElement-based components into Hybris SmartEdit for seamless content-team customization.',
+          'Integrated the Klarna payment method into SAP Commerce (Hybris), ensuring seamless checkout experiences.',
+          'Implemented responsive UI components using React, TypeScript, and SCSS for cross-device compatibility.',
+          'Migrated a LitElement-based frontend to React with Redux, improving maintainability and long-term scalability.',
+        ],
+      },
+      {
+        client: 'Retail Finance (DFM) — Royal Enfield',
+        period: 'Jan 2022 — Nov 2022',
+        bullets: [
+          'Developed a responsive DFM portal UI using React Bootstrap across the RE mobile app, dealer iPad, and website, ensuring cross-device consistency through reusable components.',
+          'Gathered requirements and built autosaving loan-enquiry forms for financers including Kotak and Tata Capital.',
+          'Collaborated with financers and business teams to streamline the loan enquiry workflow and turnaround time.',
+          'Used React with a Redux architecture to strengthen global state management and project performance.',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'globallogic',
+    role: 'Software Engineer',
+    company: 'GlobalLogic Pvt. Ltd. (Hitachi Group)',
+    location: 'Noida, India',
+    period: 'Mar 2019 — Dec 2021',
+    summary:
+      'Delivered responsive, high-performance frontend solutions across non-profit and healthcare domains using React, Redux, and modern JavaScript tooling.',
+    highlights: [
+      'Coordinated with designers, QA, and product owners across agile sprints to deliver features on schedule.',
+      'Wrote clean, reusable, and testable code following React and Redux best practices across client projects.',
+    ],
+    engagements: [
+      {
+        client: 'Kid Pack Direct — Cradles 2 Crayons (U.S.-based non-profit)',
+        period: 'Jan 2020 — Dec 2021',
+        bullets: [
+          'Implemented new features using React & Redux, refactoring class-based components to functional components with React Hooks (useState, useEffect, useReducer).',
+          'Created responsive and modular UI components using SASS and the Material-UI React framework.',
+          'Wrote unit tests for refactored components using Jest, improving code reliability and reducing regression bugs.',
+          'Improved application load time by ~15% through component-level code splitting and optimized re-renders.',
+        ],
+      },
+      {
+        client: 'Health Roster App — Allocate Software',
+        period: 'Mar 2019 — Dec 2020',
+        bullets: [
+          'Migrated a legacy Flash-based rostering application to a modern React codebase, preserving existing functionality and improving global state management with Redux.',
+          'Wrote unit and integration test cases for each module using Jest and Enzyme to ensure quality assurance.',
+          'Collaborated with BAs and QA to validate rostering logic against NHS requirements, ensuring zero critical defects.',
+          'Reduced manual scheduling conflicts by ~20% through real-time roster visibility and validation rules.',
+          'Awarded "Spotlight of the Month" (Oct \'20) for strong technical competencies and contribution to the project.',
+        ],
+      },
+    ],
+  },
+]

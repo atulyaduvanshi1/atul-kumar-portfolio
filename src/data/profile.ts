@@ -1,0 +1,25 @@
+export const profile = {
+  name: 'Atul Kumar',
+  title: 'Senior React Frontend Engineer',
+  tagline: 'Building fast, accessible, enterprise-grade web apps.',
+  summary:
+    'Frontend engineer with 7+ years building scalable, enterprise-grade web applications for government, retail, fintech, and healthcare clients. Deep expertise in React, Next.js, and TypeScript, with hands-on ownership of design systems, complex state architecture, and performance optimization. Currently delivering government-backed smart city dashboards and global retail commerce platforms at Nagarro.',
+  location: 'Lucknow, Uttar Pradesh, India',
+  availability:
+    'Immediate joiner · Open to Pan-India relocation, remote & hybrid',
+  yearsExperience: 7,
+  email: 'atulyaduvanshi1@gmail.com',
+  phone: '+91 8182003015',
+  resumeUrl: '/Atul_Kumar_Resume.pdf',
+  social: {
+    linkedin: 'https://linkedin.com/in/atulyaduvanshi',
+  },
+  roles: ['React.js', 'Next.js', 'TypeScript', 'Micro Frontends'],
+} as const
+
+export const heroStats = [
+  { label: 'Years of experience', value: 7, suffix: '+' },
+  { label: 'Enterprise platforms shipped', value: 5, suffix: '+' },
+  { label: 'Faster page loads delivered', value: 30, suffix: '%' },
+  { label: 'Industries served', value: 4, suffix: '' },
+] as const
