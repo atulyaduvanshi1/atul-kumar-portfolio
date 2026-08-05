@@ -65,7 +65,7 @@ export function Hero() {
           transition={{ duration: 0.7, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
           className="text-balance max-w-4xl text-4xl font-semibold tracking-tight text-foreground sm:text-6xl"
         >
-          Senior React engineer building{' '}
+          Senior Frontend Engineer building{' '}
           <span className="text-gradient">interfaces that scale</span>
         </motion.h1>
 
