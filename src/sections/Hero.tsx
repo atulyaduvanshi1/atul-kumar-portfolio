@@ -40,6 +40,15 @@ export function Hero() {
           />
         </motion.div>
 
+        <motion.p
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.02, ease: [0.16, 1, 0.3, 1] }}
+          className="mb-3 text-sm font-medium text-muted-foreground"
+        >
+          Hi, I&apos;m {profile.name} 👋
+        </motion.p>
+
         <motion.div
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
