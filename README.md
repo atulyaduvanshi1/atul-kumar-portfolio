@@ -70,11 +70,13 @@ npm run format    # Prettier — write
 - **Resume download**: `public/Atul_Kumar_Resume.pdf` is served at
   `/Atul_Kumar_Resume.pdf`. Replace this file with your latest resume before
   each deploy — the download button always points at this path.
-- **Featured Projects**: the resume's client engagements (Smart City Hub,
-  Marionnaud, Royal Enfield DFM, Kid Pack Direct, Health Roster) are
-  confidential enterprise work delivered under NDA, so they're presented as
-  case studies with real scope and measured impact rather than public
-  demo/GitHub links.
+- **Featured Projects**: these are confidential enterprise client
+  engagements delivered through Nagarro and GlobalLogic, so end-client names
+  are intentionally genericized (e.g. "Government-affiliated digital
+  initiative — Saudi Arabia" instead of the actual program name) to respect
+  client confidentiality — only the employer names are disclosed. They're
+  presented as case studies with real scope and measured impact rather than
+  public demo/GitHub links.
 - **LinkedIn URL**: set in `src/data/profile.ts` (`profile.social.linkedin`)
   — double-check it points at the right profile before deploying.
 

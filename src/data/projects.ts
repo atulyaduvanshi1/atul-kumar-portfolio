@@ -13,8 +13,8 @@ export interface Project {
 export const projects: Project[] = [
   {
     id: 'smart-city-hub',
-    name: 'Smart City Hub',
-    client: 'Saudi Arabia government-affiliated platform',
+    name: 'Smart-City Operations Dashboard',
+    client: 'Government-affiliated digital initiative — Saudi Arabia',
     period: 'May 2025 — Present',
     category: 'GovTech · Dashboards',
     description:
@@ -38,8 +38,8 @@ export const projects: Project[] = [
   },
   {
     id: 'marionnaud',
-    name: 'Marionnaud Commerce Platform',
-    client: 'A.S. Watson Group',
+    name: 'Beauty Retail Commerce Platform',
+    client: 'Pan-European beauty retailer',
     period: 'Jan 2023 — Apr 2025',
     category: 'Retail · E-commerce',
     description:
@@ -62,14 +62,14 @@ export const projects: Project[] = [
   {
     id: 'royal-enfield-dfm',
     name: 'Retail Finance (DFM) Portal',
-    client: 'Royal Enfield',
+    client: 'Major two-wheeler manufacturer',
     period: 'Jan 2022 — Nov 2022',
     category: 'Fintech · Retail',
     description:
-      'A cross-device loan-enquiry portal spanning the Royal Enfield mobile app, dealer iPad app, and website — built with autosaving forms integrated against financer partners including Kotak and Tata Capital.',
+      "A cross-device loan-enquiry portal spanning a two-wheeler manufacturer's mobile app, dealer iPad app, and website — built with autosaving forms integrated against multiple bank and NBFC financing partners.",
     impact: [
       'Single reusable UI shipped across app, iPad & web',
-      'Autosaving forms integrated with Kotak & Tata Capital',
+      'Autosaving forms integrated with multiple financing partners',
       'Streamlined loan-enquiry turnaround for dealer teams',
     ],
     stack: ['React', 'Redux', 'React Bootstrap'],
@@ -77,8 +77,8 @@ export const projects: Project[] = [
   },
   {
     id: 'health-roster',
-    name: 'Health Roster App',
-    client: 'Allocate Software',
+    name: 'Healthcare Workforce Rostering Platform',
+    client: 'Enterprise rostering software provider — NHS-aligned, UK',
     period: 'Mar 2019 — Dec 2020',
     category: 'Healthcare · Enterprise migration',
     description:
@@ -93,8 +93,8 @@ export const projects: Project[] = [
   },
   {
     id: 'kid-pack-direct',
-    name: 'Kid Pack Direct',
-    client: 'Cradles 2 Crayons (U.S. non-profit)',
+    name: 'Donation Logistics Platform',
+    client: "U.S.-based children's non-profit",
     period: 'Jan 2020 — Dec 2021',
     category: 'Non-profit · Web app',
     description:

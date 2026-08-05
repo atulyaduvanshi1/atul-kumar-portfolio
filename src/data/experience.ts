@@ -35,7 +35,7 @@ export const experience: ExperienceEntry[] = [
     engagements: [
       {
         client:
-          'Smart City Hub — Saudi Arabia government-affiliated digital platform',
+          'Government-affiliated smart-city digital platform — Saudi Arabia',
         period: 'May 2025 — Present',
         bullets: [
           'Developed scalable dashboard applications using Next.js, React, and TypeScript with App Router, reusable layouts, and modular component architecture.',
@@ -49,7 +49,7 @@ export const experience: ExperienceEntry[] = [
         ],
       },
       {
-        client: 'Marionnaud — A.S. Watson Group',
+        client: 'Pan-European beauty retail e-commerce platform',
         period: 'Jan 2023 — Apr 2025',
         bullets: [
           'Developed reusable and lightweight web components using LitElement for high-performance UI.',
@@ -60,11 +60,11 @@ export const experience: ExperienceEntry[] = [
         ],
       },
       {
-        client: 'Retail Finance (DFM) — Royal Enfield',
+        client: 'Retail finance (DFM) portal — major two-wheeler manufacturer',
         period: 'Jan 2022 — Nov 2022',
         bullets: [
-          'Developed a responsive DFM portal UI using React Bootstrap across the RE mobile app, dealer iPad, and website, ensuring cross-device consistency through reusable components.',
-          'Gathered requirements and built autosaving loan-enquiry forms for financers including Kotak and Tata Capital.',
+          "Developed a responsive DFM portal UI using React Bootstrap across the manufacturer's mobile app, dealer iPad app, and website, ensuring cross-device consistency through reusable components.",
+          'Gathered requirements and built autosaving loan-enquiry forms integrated with multiple bank and NBFC financing partners.',
           'Collaborated with financers and business teams to streamline the loan enquiry workflow and turnaround time.',
           'Used React with a Redux architecture to strengthen global state management and project performance.',
         ],
@@ -85,7 +85,8 @@ export const experience: ExperienceEntry[] = [
     ],
     engagements: [
       {
-        client: 'Kid Pack Direct — Cradles 2 Crayons (U.S.-based non-profit)',
+        client:
+          "Donation-logistics platform — U.S.-based children's non-profit",
         period: 'Jan 2020 — Dec 2021',
         bullets: [
           'Implemented new features using React & Redux, refactoring class-based components to functional components with React Hooks (useState, useEffect, useReducer).',
@@ -95,7 +96,7 @@ export const experience: ExperienceEntry[] = [
         ],
       },
       {
-        client: 'Health Roster App — Allocate Software',
+        client: 'Healthcare workforce rostering platform — NHS-aligned, UK',
         period: 'Mar 2019 — Dec 2020',
         bullets: [
           'Migrated a legacy Flash-based rostering application to a modern React codebase, preserving existing functionality and improving global state management with Redux.',

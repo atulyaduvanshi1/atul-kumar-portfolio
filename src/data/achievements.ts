@@ -20,7 +20,7 @@ export const achievements: Achievement[] = [
     id: 'spotlight-of-month',
     title: 'Spotlight of the Month',
     description:
-      'Recognized on the Health Roster App engagement for strong technical competencies and contribution to a mission-critical NHS migration project.',
+      'Recognized on an NHS-aligned healthcare rostering migration engagement for strong technical competencies and contribution to a mission-critical project.',
     year: 'Oct 2020',
     icon: 'star',
   },
@@ -28,7 +28,7 @@ export const achievements: Achievement[] = [
     id: 'core-web-vitals',
     title: '~30% Faster Page Loads',
     description:
-      'Improved Core Web Vitals (LCP, INP, CLS) on Smart City Hub through code splitting, lazy loading, memoization, and rendering optimizations.',
+      'Improved Core Web Vitals (LCP, INP, CLS) on a government-affiliated smart-city dashboard platform through code splitting, lazy loading, memoization, and rendering optimizations.',
     year: '2025',
     icon: 'trending-up',
   },
@@ -36,7 +36,7 @@ export const achievements: Achievement[] = [
     id: 'zero-defects',
     title: 'Zero Critical Defects',
     description:
-      'Validated NHS rostering logic with QA and business analysts end-to-end, shipping the Health Roster migration with zero critical defects.',
+      'Validated NHS rostering logic with QA and business analysts end-to-end, shipping the healthcare rostering migration with zero critical defects.',
     year: '2020',
     icon: 'shield-check',
   },
