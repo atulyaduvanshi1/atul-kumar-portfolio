@@ -44,7 +44,7 @@ export const experience: ExperienceEntry[] = [
         period: 'May 2025 — Present',
         bullets: [
           'Developed scalable dashboard applications using Next.js, React, and TypeScript with App Router, reusable layouts, and modular component architecture.',
-          'Built and maintained a scalable design system using Tailwind CSS and shadcn/ui, ensuring consistent styling across the platform.',
+          'Built and maintained a scalable design system using Tailwind CSS and shadcn/ui, ensuring consistent styling across the platform; containerized local development and builds with Docker for environment parity.',
           'Implemented JWT authentication using short-lived access tokens and refresh tokens, with RBAC for Admin, Company, and Partner roles enforcing permissions across protected routes and actions.',
           'Built modular custom React hooks and leveraged Redux Toolkit for centralized state management, simplifying complex state logic across authentication and dashboard modules.',
           'Engineered interactive Mapbox GL JS visualizations with animations, custom markers, and real-time geospatial analytics for operational dashboards.',
@@ -62,6 +62,7 @@ export const experience: ExperienceEntry[] = [
           'Integrated product search with autosuggest and debounced queries against catalog APIs, reducing redundant network calls and improving result latency while keeping suggestions locale-aware across every supported storefront.',
           'Implemented country-specific address and postal code validation, tax display, and GDPR consent flows, meeting EU regulatory requirements across all markets and reducing failed order submissions during checkout.',
           'Owned the React checkout flow and integrated Klarna payments, with idempotent submission and graceful failure states.',
+          'Contributed to migrating the monolithic storefront toward a micro-frontend architecture, enabling independent deployment of catalog and checkout domains across market teams.',
         ],
       },
       {

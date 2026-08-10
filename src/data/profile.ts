@@ -6,7 +6,7 @@ export const profile = {
   tagline: 'Building fast, accessible, enterprise-grade web apps.',
   photo,
   summary:
-    'Frontend engineer with 7+ years building scalable, enterprise-grade web applications for government, retail, fintech, and healthcare clients. Deep expertise in React, Next.js, TypeScript, Redux, and micro-frontend architecture, with hands-on ownership of design systems, complex state architecture, and performance optimization. Currently delivering government-backed smart city dashboards and global retail commerce platforms at Nagarro.',
+    'Frontend engineer with 7+ years building scalable, enterprise-grade web applications for government, retail, fintech, and healthcare clients — including storefronts serving 7 European markets and multi-role government dashboards with RBAC. Deep expertise in React, Next.js, TypeScript, Redux, and micro-frontend architecture, with hands-on ownership of design systems, complex state architecture, and performance optimization. Currently delivering government-backed smart city dashboards and global retail commerce platforms at Nagarro.',
   location: 'Lucknow, Uttar Pradesh, India',
   availability:
     'Immediate joiner · Open to Pan-India relocation, remote & hybrid',
