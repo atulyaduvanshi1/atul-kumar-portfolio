@@ -1,5 +1,5 @@
 import { CheckCircle2, Mail, MapPin, Phone, Send } from 'lucide-react'
-import { FaLinkedin } from 'react-icons/fa6'
+import { FaGithub, FaLinkedin } from 'react-icons/fa6'
 import { profile } from '@/data'
 import { Container } from '@/components/common/Container'
 import { SectionHeading } from '@/components/common/SectionHeading'
@@ -31,6 +31,14 @@ const contactMethods = [
     label: 'LinkedIn',
     value: 'Connect on LinkedIn',
     href: profile.social.linkedin,
+    external: true,
+  },
+  {
+    icon: FaGithub,
+    label: 'GitHub',
+    value: 'View my GitHub',
+    href: profile.social.github,
+    external: true,
   },
   { icon: MapPin, label: 'Location', value: profile.location, href: undefined },
 ]
@@ -67,13 +75,9 @@ export function Contact() {
                       {method.href ? (
                         <a
                           href={method.href}
-                          target={
-                            method.label === 'LinkedIn' ? '_blank' : undefined
-                          }
+                          target={method.external ? '_blank' : undefined}
                           rel={
-                            method.label === 'LinkedIn'
-                              ? 'noreferrer noopener'
-                              : undefined
+                            method.external ? 'noreferrer noopener' : undefined
                           }
                           {...linkCursor}
                           className="block truncate text-sm font-medium text-foreground hover:text-accent"

@@ -6,7 +6,7 @@ export const profile = {
   tagline: 'Building fast, accessible, enterprise-grade web apps.',
   photo,
   summary:
-    'Frontend engineer with 7+ years building scalable, enterprise-grade web applications for government, retail, fintech, and healthcare clients. Deep expertise in React, Next.js, and TypeScript, with hands-on ownership of design systems, complex state architecture, and performance optimization. Currently delivering government-backed smart city dashboards and global retail commerce platforms at Nagarro.',
+    'Frontend engineer with 7+ years building scalable, enterprise-grade web applications for government, retail, fintech, and healthcare clients. Deep expertise in React, Next.js, TypeScript, Redux, and micro-frontend architecture, with hands-on ownership of design systems, complex state architecture, and performance optimization. Currently delivering government-backed smart city dashboards and global retail commerce platforms at Nagarro.',
   location: 'Lucknow, Uttar Pradesh, India',
   availability:
     'Immediate joiner · Open to Pan-India relocation, remote & hybrid',
@@ -16,6 +16,7 @@ export const profile = {
   resumeUrl: '/Atul_Kumar_Resume.pdf',
   social: {
     linkedin: 'https://linkedin.com/in/atulyaduvanshi',
+    github: 'https://github.com/atulyaduvanshi1',
   },
   roles: ['React.js', 'Next.js', 'TypeScript', 'Micro Frontends'],
 } as const

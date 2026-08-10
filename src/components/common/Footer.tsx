@@ -1,5 +1,5 @@
 import { Mail } from 'lucide-react'
-import { FaLinkedin } from 'react-icons/fa6'
+import { FaGithub, FaLinkedin } from 'react-icons/fa6'
 import { navLinks, profile } from '@/data'
 import { useCursorHover } from '@/hooks/useCursorHover'
 import { Container } from './Container'
@@ -71,6 +71,18 @@ export function Footer() {
                   >
                     <FaLinkedin className="h-3.5 w-3.5" aria-hidden="true" />
                     LinkedIn
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href={profile.social.github}
+                    target="_blank"
+                    rel="noreferrer noopener"
+                    {...linkCursor}
+                    className="inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+                  >
+                    <FaGithub className="h-3.5 w-3.5" aria-hidden="true" />
+                    GitHub
                   </a>
                 </li>
               </ul>

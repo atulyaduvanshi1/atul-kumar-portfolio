@@ -15,11 +15,10 @@ export const skillGroups: SkillGroup[] = [
     description: 'Application-layer building blocks',
     items: [
       'React.js',
-      'Next.js',
+      'Next.js (SSR/SSG/ISR)',
       'Redux Toolkit',
       'React Hooks',
       'TanStack Query',
-      'LitElement',
     ],
   },
   {
@@ -37,29 +36,54 @@ export const skillGroups: SkillGroup[] = [
   {
     category: 'Testing & Quality',
     description: 'Keeping large codebases regression-safe',
-    items: ['Jest', 'Enzyme', 'Unit & Integration Testing', 'SonarQube'],
+    items: [
+      'Jest',
+      'React Testing Library',
+      'Enzyme',
+      'Unit & Integration Testing',
+      'SonarQube',
+    ],
   },
   {
     category: 'Architecture & Integration',
     description: 'How the pieces connect in production',
     items: [
       'REST APIs',
+      'JWT Auth',
       'RBAC',
-      'SSR',
+      'Micro Frontends',
       'Mapbox GL JS',
       'Firebase / Firestore',
-      'SAP Commerce (Hybris)',
       'Klarna Payments',
+    ],
+  },
+  {
+    category: 'Performance & Accessibility',
+    description: 'Measuring what users actually feel',
+    items: [
+      'Core Web Vitals',
+      'Lighthouse',
+      'Web Accessibility (WCAG)',
+      'Semantic HTML & ARIA',
     ],
   },
   {
     category: 'Tools & Platforms',
     description: 'Day-to-day engineering workflow',
-    items: ['Docker', 'Git', 'GitLab', 'JIRA', 'Confluence', 'Postman'],
+    items: [
+      'Docker',
+      'Git',
+      'GitLab',
+      'JIRA',
+      'Confluence',
+      'SharePoint',
+      'Postman',
+      'Slack',
+    ],
   },
   {
     category: 'AI-Assisted Development',
     description: 'Shipping faster without cutting corners',
-    items: ['GitHub Copilot', 'Claude', 'Cursor'],
+    items: ['GitHub Copilot', 'Claude', 'Cursor', 'Wispr Flow'],
   },
 ]

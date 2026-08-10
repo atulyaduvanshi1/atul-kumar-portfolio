@@ -34,7 +34,7 @@ export const experience: ExperienceEntry[] = [
     highlights: [
       'Collaborated with product managers, designers, QA engineers, and backend developers to build scalable, maintainable React applications while enforcing coding standards and best practices.',
       'Mentored junior engineers on React, component architecture, and frontend best practices, improving onboarding, code quality, and overall team productivity.',
-      'Championed Storybook-driven component development across enterprise client engagements, partnering with UI/UX designers and product managers to translate Figma designs into pixel-accurate, accessible interfaces.',
+      'Championed Storybook-driven component development across enterprise client engagements, partnering with UI/UX designers and product managers to translate Figma designs into pixel-accurate, WCAG-compliant React interfaces using semantic HTML, ARIA attributes, and keyboard navigation.',
       'Received a "Highly Valuable" rating in the 2025–26 appraisal cycle for exceptional performance, ownership of mission-critical projects, and consistent delivery of scalable, high-quality frontend solutions.',
     ],
     engagements: [
@@ -45,8 +45,7 @@ export const experience: ExperienceEntry[] = [
         bullets: [
           'Developed scalable dashboard applications using Next.js, React, and TypeScript with App Router, reusable layouts, and modular component architecture.',
           'Built and maintained a scalable design system using Tailwind CSS and shadcn/ui, ensuring consistent styling across the platform.',
-          'Implemented multi-role authentication (Admin, Company, Partner) with RBAC for secure, dynamic access control.',
-          'Integrated RESTful APIs with authentication, caching, pagination, and error handling to deliver responsive, data-driven dashboard experiences.',
+          'Implemented JWT authentication using short-lived access tokens and refresh tokens, with RBAC for Admin, Company, and Partner roles enforcing permissions across protected routes and actions.',
           'Built modular custom React hooks and leveraged Redux Toolkit for centralized state management, simplifying complex state logic across authentication and dashboard modules.',
           'Engineered interactive Mapbox GL JS visualizations with animations, custom markers, and real-time geospatial analytics for operational dashboards.',
           'Leveraged TanStack Query for efficient server-state management, caching, and background data synchronization, reducing redundant API calls and improving data consistency.',
@@ -57,11 +56,12 @@ export const experience: ExperienceEntry[] = [
         client: 'Pan-European beauty retail e-commerce platform',
         period: 'Jan 2023 — Apr 2025',
         bullets: [
-          'Developed reusable and lightweight web components using LitElement for high-performance UI.',
-          'Integrated LitElement-based components into Hybris SmartEdit for seamless content-team customization.',
-          'Integrated the Klarna payment method into SAP Commerce (Hybris), ensuring seamless checkout experiences.',
-          'Implemented responsive UI components using React, TypeScript, and SCSS for cross-device compatibility.',
-          'Migrated a LitElement-based frontend to React with Redux, improving maintainability and long-term scalability.',
+          'Built a React and TypeScript storefront serving 7 European markets — including Italy, Austria, and France — from a single scalable codebase, with domain-based locale routing resolving language, currency, and product catalog per country.',
+          'Developed product listing (PLP) and detail (PDP) pages with faceted filtering, variant selection, and dynamic pricing.',
+          'Built custom React hooks including useLocale and useMediaQuery to standardize shared storefront logic.',
+          'Integrated product search with autosuggest and debounced queries against catalog APIs, reducing redundant network calls and improving result latency while keeping suggestions locale-aware across every supported storefront.',
+          'Implemented country-specific address and postal code validation, tax display, and GDPR consent flows, meeting EU regulatory requirements across all markets and reducing failed order submissions during checkout.',
+          'Owned the React checkout flow and integrated Klarna payments, with idempotent submission and graceful failure states.',
         ],
       },
       {
@@ -82,7 +82,7 @@ export const experience: ExperienceEntry[] = [
     company: 'GlobalLogic Pvt. Ltd. (Hitachi Group)',
     logo: globalLogicLogo,
     location: 'Noida, India',
-    period: 'Mar 2019 — Dec 2021',
+    period: 'Dec 2018 — Dec 2021',
     summary:
       'Delivered responsive, high-performance frontend solutions across non-profit and healthcare domains using React, Redux, and modern JavaScript tooling.',
     highlights: [
