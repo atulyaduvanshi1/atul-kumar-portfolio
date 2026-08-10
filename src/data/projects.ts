@@ -98,7 +98,7 @@ export const projects: Project[] = [
     id: 'kid-pack-direct',
     name: 'Donation Logistics Platform',
     client: "U.S.-based children's non-profit",
-    period: 'Jan 2020 — Dec 2021',
+    period: 'Jan 2021 — Dec 2021',
     category: 'Non-profit · Web app',
     description:
       "Feature development and a class-to-hooks refactor for a donation-logistics platform used by a U.S. children's non-profit, with a focus on load-time performance and test coverage.",

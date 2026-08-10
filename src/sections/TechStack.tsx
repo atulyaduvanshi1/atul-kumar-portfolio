@@ -10,7 +10,6 @@ import {
   SiJest,
   SiDocker,
   SiGit,
-  SiGitlab,
   SiJira,
   SiFirebase,
   SiBootstrap,
@@ -20,6 +19,7 @@ import {
   SiHtml5,
   SiCss,
   SiVite,
+  SiWebpack,
 } from 'react-icons/si'
 import { techStack, type TechItem } from '@/data'
 import { Container } from '@/components/common/Container'
@@ -36,7 +36,6 @@ const iconMap: Record<TechItem['icon'], IconType> = {
   jest: SiJest,
   docker: SiDocker,
   git: SiGit,
-  gitlab: SiGitlab,
   jira: SiJira,
   firebase: SiFirebase,
   bootstrap: SiBootstrap,
@@ -46,6 +45,7 @@ const iconMap: Record<TechItem['icon'], IconType> = {
   html5: SiHtml5,
   css3: SiCss,
   vite: SiVite,
+  webpack: SiWebpack,
 }
 
 function Marquee({

@@ -11,7 +11,6 @@ export interface TechItem {
     | 'jest'
     | 'docker'
     | 'git'
-    | 'gitlab'
     | 'jira'
     | 'firebase'
     | 'bootstrap'
@@ -21,6 +20,7 @@ export interface TechItem {
     | 'html5'
     | 'css3'
     | 'vite'
+    | 'webpack'
 }
 
 export const techStack: TechItem[] = [
@@ -34,7 +34,6 @@ export const techStack: TechItem[] = [
   { name: 'Jest', icon: 'jest' },
   { name: 'Docker', icon: 'docker' },
   { name: 'Git', icon: 'git' },
-  { name: 'GitLab', icon: 'gitlab' },
   { name: 'JIRA', icon: 'jira' },
   { name: 'Firebase', icon: 'firebase' },
   { name: 'Bootstrap', icon: 'bootstrap' },
@@ -44,4 +43,5 @@ export const techStack: TechItem[] = [
   { name: 'HTML5', icon: 'html5' },
   { name: 'CSS3', icon: 'css3' },
   { name: 'Vite', icon: 'vite' },
+  { name: 'Webpack', icon: 'webpack' },
 ]

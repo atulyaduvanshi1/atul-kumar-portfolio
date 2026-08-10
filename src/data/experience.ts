@@ -94,7 +94,7 @@ export const experience: ExperienceEntry[] = [
       {
         client:
           "Donation-logistics platform — U.S.-based children's non-profit",
-        period: 'Jan 2020 — Dec 2021',
+        period: 'Jan 2021 — Dec 2021',
         bullets: [
           'Implemented new features using React & Redux, refactoring class-based components to functional components with React Hooks (useState, useEffect, useReducer).',
           'Created responsive and modular UI components using SASS and the Material-UI React framework.',
