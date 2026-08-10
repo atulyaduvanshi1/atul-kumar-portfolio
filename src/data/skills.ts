@@ -72,6 +72,7 @@ export const skillGroups: SkillGroup[] = [
     description: 'Day-to-day engineering workflow',
     items: [
       'Docker',
+      'CI/CD Pipelines',
       'Git',
       'GitLab',
       'JIRA',

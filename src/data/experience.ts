@@ -30,10 +30,10 @@ export const experience: ExperienceEntry[] = [
     period: 'Jan 2022 — Present',
     current: true,
     summary:
-      'Delivering enterprise-grade digital platforms for government-backed and global retail clients — spanning full-stack frontend architecture, authentication systems, real-time data visualization, and design-system development.',
+      'Delivering enterprise-grade digital platforms for government-backed and global retail clients — spanning frontend architecture, authentication systems, real-time data visualization, and design-system development.',
     highlights: [
-      'Collaborated with product managers, designers, QA engineers, and backend developers to build scalable, maintainable React applications while enforcing coding standards and best practices.',
-      'Mentored junior engineers on React, component architecture, and frontend best practices, improving onboarding, code quality, and overall team productivity.',
+      'Collaborated with product, design, QA, and backend teams across Agile sprints to build scalable React applications, enforcing coding standards through peer code reviews, SonarQube quality gates, and CI/CD pipelines.',
+      'Mentored junior engineers on React, component architecture, and frontend best practices, improving onboarding time, code quality, and overall team productivity through pairing and structured code reviews.',
       'Championed Storybook-driven component development across enterprise client engagements, partnering with UI/UX designers and product managers to translate Figma designs into pixel-accurate, WCAG-compliant React interfaces using semantic HTML, ARIA attributes, and keyboard navigation.',
       'Received a "Highly Valuable" rating in the 2025–26 appraisal cycle for exceptional performance, ownership of mission-critical projects, and consistent delivery of scalable, high-quality frontend solutions.',
     ],
@@ -43,11 +43,11 @@ export const experience: ExperienceEntry[] = [
           'Government-affiliated smart-city digital platform — Saudi Arabia',
         period: 'May 2025 — Present',
         bullets: [
-          'Developed scalable dashboard applications using Next.js, React, and TypeScript with App Router, reusable layouts, and modular component architecture.',
+          'Developed scalable dashboard applications using Next.js, React, and TypeScript with App Router, server components, reusable layouts, and a modular component architecture supporting three distinct user roles.',
           'Built and maintained a scalable design system using Tailwind CSS and shadcn/ui, ensuring consistent styling across the platform; containerized local development and builds with Docker for environment parity.',
           'Implemented JWT authentication using short-lived access tokens and refresh tokens, with RBAC for Admin, Company, and Partner roles enforcing permissions across protected routes and actions.',
           'Built modular custom React hooks and leveraged Redux Toolkit for centralized state management, simplifying complex state logic across authentication and dashboard modules.',
-          'Engineered interactive Mapbox GL JS visualizations with animations, custom markers, and real-time geospatial analytics for operational dashboards.',
+          'Engineered interactive Mapbox GL JS visualizations with marker clustering, custom overlays, and animated transitions, powering real-time geospatial analytics across city-wide operational dashboards.',
           'Leveraged TanStack Query for efficient server-state management, caching, and background data synchronization, reducing redundant API calls and improving data consistency.',
           'Optimized application performance through code splitting, lazy loading, memoization, and efficient rendering — achieving ~30% faster page loads, improved Core Web Vitals (LCP, INP, CLS), and seamless cross-browser compatibility.',
         ],
@@ -85,7 +85,7 @@ export const experience: ExperienceEntry[] = [
     location: 'Noida, India',
     period: 'Dec 2018 — Dec 2021',
     summary:
-      'Delivered responsive, high-performance frontend solutions across non-profit and healthcare domains using React, Redux, and modern JavaScript tooling.',
+      'Delivered responsive, high-performance frontend solutions across non-profit and healthcare domains using React, Redux, and modern JavaScript tooling within cross-functional Agile delivery teams.',
     highlights: [
       'Coordinated with designers, QA, and product owners across agile sprints to deliver features on schedule.',
       'Wrote clean, reusable, and testable code following React and Redux best practices across client projects.',
@@ -106,7 +106,7 @@ export const experience: ExperienceEntry[] = [
         client: 'Healthcare workforce rostering platform — NHS-aligned, UK',
         period: 'Mar 2019 — Dec 2020',
         bullets: [
-          'Migrated a legacy Flash-based rostering application to a modern React codebase, preserving existing functionality and improving global state management with Redux.',
+          'Migrated a legacy Flash-based rostering application to a modern React codebase, preserving existing functionality across all scheduling modules while improving global state management with Redux.',
           'Wrote unit and integration test cases for each module using Jest and Enzyme to ensure quality assurance.',
           'Collaborated with BAs and QA to validate rostering logic against NHS requirements, ensuring zero critical defects.',
           'Reduced manual scheduling conflicts by ~20% through real-time roster visibility and validation rules.',
