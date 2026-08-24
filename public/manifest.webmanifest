@@ -1,0 +1,29 @@
+{
+  "name": "Atul Kumar — Senior React Frontend Engineer",
+  "short_name": "Atul Kumar",
+  "description": "Atul Kumar — Senior React Frontend Engineer with 7+ years building scalable, enterprise-grade web applications using React, Next.js, and TypeScript.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0d",
+  "theme_color": "#0a0a0d",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/maskable-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
